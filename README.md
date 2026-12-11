@@ -3,6 +3,7 @@
 <div align="center">
 
 <img src="cover.webp" width="100%" alt="TryHackMe Advent of Cyber 2026 - Back to Wareville">
+cover.webp.jpg
 
 **My TryHackMe Advent of Cyber 2026 Journey**
 
