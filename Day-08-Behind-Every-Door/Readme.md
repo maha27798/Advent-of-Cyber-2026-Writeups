@@ -103,7 +103,7 @@ http://<TARGET_IP>
 
 **Screenshot — Wareville Gazette Homepage**
 
-![Wareville Gazette homepage](![Day 8 Homepage](day8-homepage.png))
+(![Day 8 Homepage](day8-homepage.png))
 
 **Observation:**
 
