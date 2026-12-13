@@ -214,7 +214,7 @@ The discovered configuration file was opened in the browser.
 
 **Screenshot — Configuration File Contents**
 
-![Exposed config.env file](images/day8-configenv.png)
+![Exposed config.env file](day8-configenv.png)
 
 *The password value is intentionally hidden.*
 
@@ -234,7 +234,7 @@ The credentials discovered in the configuration file were used within the author
 
 **Screenshot — Admin Login Page**
 
-![Admin login page](images/day8-login.png)
+![Admin login page](day8-login.png)
 
 *The password field is hidden.*
 
@@ -242,7 +242,7 @@ After successful authentication, the staff dashboard became accessible.
 
 **Screenshot — Staff Dashboard**
 
-![Staff dashboard](images/day8-dashboard.png)
+![Staff dashboard](day8-dashboard.png)
 
 *The flag banner is intentionally hidden.*
 
