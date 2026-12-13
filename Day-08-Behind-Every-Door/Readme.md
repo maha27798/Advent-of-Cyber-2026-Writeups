@@ -153,7 +153,7 @@ gobuster dir -u http://<TARGET_IP> -w /usr/share/wordlists/dirb/common.txt
 
 **Screenshot — First Gobuster Scan**
 
-![First Gobuster scan](images/day8-gobuster1.png)
+![First Gobuster scan](day8-gobuster1.png)
 
 *One result line is intentionally hidden because it contains a room-specific answer.*
 
