@@ -232,8 +232,7 @@ The credentials discovered in the configuration file were used within the author
 
 **Screenshot — Admin Login Page**
 
-![Admin login page](Day-08-Behind-Every-Door/images/day8-login.png
-)
+![Admin login page]("C:\Users\mahaf\Desktop\AOC\DAY8\day8-login.png")
 
 *The password field is hidden.*
 
