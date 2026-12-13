@@ -4,7 +4,7 @@
 |---|---|
 | **Platform** | TryHackMe |
 | **Event** | Advent of Cyber 2026 — Day 8 |
-| **Room** | `<room link>` |
+| **Room** | `Behind Every Door: Directory Brute-Forcing with Gobuster` |
 | **Category** | Web Enumeration |
 | **Type** | Walkthrough (AttackBox + Lab Machine) |
 | **Estimated Time** | 25 minutes |
