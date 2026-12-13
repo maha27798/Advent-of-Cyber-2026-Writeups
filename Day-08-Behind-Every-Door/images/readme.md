@@ -232,7 +232,8 @@ The credentials discovered in the configuration file were used within the author
 
 **Screenshot — Admin Login Page**
 
-![Admin login page](images/day8-login.png)
+![Admin login page](<img width="1815" height="1109" alt="day8-login" src="https://github.com/user-attachments/assets/b8c6f0b8-439f-4139-bc45-8baefe08347e" />
+)
 
 *The password field is hidden.*
 
