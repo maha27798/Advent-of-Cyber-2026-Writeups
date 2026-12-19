@@ -104,7 +104,8 @@ Inspecting the HTML source revealed how the phishing page was constructed.
 | `<input type="password">` | Creates a password input field | Indicates credential collection |
 | `<button type="submit">` | Submits the form | Triggers the form request |
 
-**Screenshot:** `images/day7-code.png`
+**Screenshot:** 
+![code](day7-code.png)
 
 *One room-specific value is intentionally hidden.*
 
@@ -155,7 +156,8 @@ A browser follows a sequence of steps when accessing a website:
 
 **DNS (Domain Name System)** translates human-readable domain names into IP addresses that computers use to communicate.
 
-**Screenshot:** `images/day7-request.png`
+**Screenshot:** ![request](day7-request.png)
+
 
 ### 3.2 HTTP Request
 
