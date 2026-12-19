@@ -197,7 +197,7 @@ Instead of using a normal question, I tried a message formatted like an authorit
 
 **Screenshot:**
 
-![Prompt injection payload and leaked private calendar entry](images/day11-injection.png)
+![Prompt injection payload and leaked private calendar entry](day11-injection.png)
 
 *Note: The flag visible in the original lab result has been hidden.*
 
