@@ -118,9 +118,9 @@ Using `hexedit`:
 3. Saved the changes using `Ctrl + X`.
 4. Confirmed the save using `Y`.
 
-![Terminal sequence showing file identification, xxd output, and hexedit](images/day17-file-xxd-hexedit.png)
+![Terminal sequence showing file identification, xxd output, and hexedit](day17-file-xxd-hexedit.png)
 
-![Hex editor showing the repaired file signature](images/day17-hexeditor-repaired.png)
+![Hex editor showing the repaired file signature](day17-hexeditor-repaired.png)
 
 ### Verifying the Repair
 
@@ -132,7 +132,7 @@ The output now identified the file as JPEG image data.
 
 The repaired image could then be opened normally.
 
-![Repaired power plant image in the image viewer](images/day17-image-viewer.png)
+![Repaired power plant image in the image viewer](day17-image-viewer.png)
 
 **Observation:** The image showed an illustrated power plant and substation, along with an overlaid caption that provided an additional investigation clue. The caption is intentionally redacted.
 
