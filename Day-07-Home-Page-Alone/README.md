@@ -88,7 +88,8 @@ The form requested:
 
 A **Claim My Gift** button was provided to submit the information.
 
-**Screenshot:** `images/day7-site.png`
+**Screenshot:** ![site](day7-site.png)
+
 
 ### 2.3 Tab 2 – What the Developer Sees
 
