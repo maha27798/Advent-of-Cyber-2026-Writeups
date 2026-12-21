@@ -1,7 +1,6 @@
 ![Advent of Cyber 2026 Cover](cover.webp.jpg)
 
 # TryHackMe Advent of Cyber 2026 — Writeups
-# TryHackMe Advent of Cyber 2026 — Writeups
 
 Welcome to my **TryHackMe Advent of Cyber 2026** journey!
 
