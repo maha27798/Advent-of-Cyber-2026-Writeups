@@ -1,157 +1,215 @@
-# 🎄 Advent-of-Cyber-2026-Writeups
+# 🎄 TryHackMe Advent of Cyber 2026 — Writeups
 
+Welcome to my **TryHackMe Advent of Cyber 2026** learning journey!
 
-<img src="cover.webp.jpg" width="100%" alt="TryHackMe Advent of Cyber 2026 - Back to Wareville">
+This repository documents my hands-on experience throughout the Advent of Cyber 2026 event. It includes cybersecurity concepts, practical lab walkthroughs, investigation methodologies, commands, observations, and key takeaways from each room.
 
+My goal is to strengthen my practical cybersecurity knowledge through consistent hands-on learning and document my progress along the way.
 
-# 🎄 TryHackMe Advent of Cyber 2026 — 24 Days of Cybersecurity Learning
+> Learning by doing. One challenge at a time. 🔐
 
-Welcome to my **TryHackMe Advent of Cyber 2026 Writeups Repository!** 🔐
+---
 
-This repository documents my 24-day hands-on cybersecurity learning journey through TryHackMe's Advent of Cyber 2026 challenge.
+## 📌 About This Repository
 
-Throughout this journey, I explore practical cybersecurity concepts, investigate security scenarios, use different tools, and document what I learn through structured writeups.
+The Advent of Cyber challenge provides an opportunity to explore different areas of cybersecurity through practical exercises and interactive labs.
 
-My goal is not just to complete rooms, but to understand the techniques, their real-world security impact, and how defenders can detect and prevent them.
+This repository focuses on:
 
-## 🎯 Objectives
+- Understanding cybersecurity concepts.
+- Practising Linux and Windows fundamentals.
+- Exploring web application security.
+- Learning reconnaissance and OSINT techniques.
+- Analysing phishing and social engineering attacks.
+- Investigating security logs and network traffic.
+- Understanding vulnerabilities and attack techniques.
+- Exploring digital forensics and malware behaviour.
+- Learning defensive security and incident response.
 
-- Build practical cybersecurity and ethical hacking skills.
-- Understand common vulnerabilities and attack techniques.
-- Gain hands-on experience with Linux, Windows, and security tools.
-- Explore web application security, network analysis, OSINT, and digital forensics.
-- Learn how attackers exploit weaknesses and how defenders respond.
-- Document practical learning and improve technical reporting skills.
+**Note:** This repository is intended for educational purposes. Room flags, passwords, and sensitive challenge answers are intentionally excluded or redacted.
 
-## 📅 24-Day Learning Progress
+---
 
-| Day    | Room / Topic                                       | Status      |
-| ------ | -------------------------------------------------- | ----------- |
-| Day 01 | Coming Soon                                        | ⏳ Pending   |
-| Day 02 | Coming Soon                                        | ⏳ Pending   |
-| Day 03 | Coming Soon                                        | ⏳ Pending   |
-| Day 04 | /home Alone — Linux CLI Basics                     | ✅ Completed |
-| Day 05 | Nothing Was Stolen — OSINT                         | ✅ Completed |
-| Day 06 | hLLM Alone — Large Language Models                 | ✅ Completed |
-| Day 07 | Home (Page) Alone — How the Web Works              | ✅ Completed |
-| Day 08 | Behind Every Door — Directory Brute-Forcing        | ✅ Completed |
-| Day 09 | Next Door Neighbour — IDOR                         | ✅ Completed |
-| Day 10 | Let Myself In — SQL Injection                      | ✅ Completed |
-| Day 11 | Say the Magic Words — Direct Prompt Injection      | ✅ Completed |
-| Day 12 | Last Cookie Standing — Race Conditions             | ✅ Completed |
-| Day 13 | Neighbourhood Watch — SOC and SIEM Fundamentals    | ✅ Completed |
-| Day 14 | The Pickpocket — Info Stealer Malware              | ✅ Completed |
-| Day 15 | Who Turned Out the Lights? — Wireshark             | ✅ Completed |
-| Day 16 | Footprints in the Snow — SSH Brute-Force           | ✅ Completed |
-| Day 17 | Unwrap the Evidence — File Carving & Steganography | ✅ Completed |
-| Day 18 | Homemade — Living Off the Land (LOTL) Attacks      | ✅ Completed |
-| Day 19 | Battle Plan — Scope, Evidence & Safe Testing       | ✅ Completed |
-| Day 20 | Coming Soon                                        | ⏳ Pending   |
-| Day 21 | Coming Soon                                        | ⏳ Pending   |
-| Day 22 | Coming Soon                                        | ⏳ Pending   |
-| Day 23 | Coming Soon                                        | ⏳ Pending   |
-| Day 24 | Coming Soon                                        | ⏳ Pending   |
+## 📅 Daily Progress
 
-**Current Progress: 16 / 24 days documented**
+<details>
+<summary><strong>🎯 Days 01–06 — Security Fundamentals</strong></summary>
 
-## 🧠 Topics Covered So Far
+| Day | Room | Main Topics | Status |
+|---|---|---|---|
+| 01 | [Who's Home?](Day-01-Whos-Home/) | Windows Users, Groups, Event Viewer, Security Logs | Completed |
+| 02 | [Key Under the Mat](Day-02-Key-Under-the-Mat/) | Password Security, Brute Force, Dictionary Attacks, MFA | Completed |
+| 03 | [Gone Phishing](Day-03-Gone-Phishing/) | Phishing, Social Engineering, Email Red Flags | Completed |
+| 04 | [/home Alone](Day-04-Home-Alone/) | Linux CLI, System Navigation, System Monitoring | Completed |
+| 05 | [Nothing Was Stolen](Day-05-OSINT%3A%20Nothing%20Was%20Stolen/) | OSINT, Metadata Analysis, ExifTool | Completed |
+| 06 | [hLLM Alone](Day-06-LLM-Alone/) | Large Language Models, AI Security, Phishing Analysis | Completed |
 
-My completed writeups cover a range of cybersecurity domains:
+</details>
 
-- **Linux & System Administration:** Linux CLI, system services, SSH.
-- **OSINT:** Public information gathering and metadata analysis.
-- **AI Security:** LLM fundamentals and direct prompt injection.
-- **Web Security:** HTTP, DNS, IDOR, SQL injection, directory enumeration.
-- **Application Security:** Race conditions and authentication weaknesses.
-- **SOC & SIEM:** Log analysis, alert triage, and incident escalation.
-- **Malware Awareness:** Information stealers and living-off-the-land techniques.
-- **Network Security:** Wireshark, packet analysis, and SSH brute-force investigation.
-- **Digital Forensics:** File signatures, metadata, file carving, and steganography.
-- **Penetration Testing Methodology:** Scope, evidence, safe proof, and responsible reporting.
+<details>
+<summary><strong>🌐 Days 07–12 — Web, AI and Application Security</strong></summary>
 
-## 🛠️ Tools & Technologies
+| Day | Room | Main Topics | Status |
+|---|---|---|---|
+| 07 | [Home (Page) Alone](Day-07-Home-Page-Alone/) | HTML, CSS, JavaScript, HTTP, DNS, Phishing | Completed |
+| 08 | [Behind Every Door](Day-08-Behind-Every-Door/) | Directory Brute-Forcing, Gobuster, Exposed Files | Completed |
+| 09 | [Next Door Neighbour](Day-09-Next-Door-Neighbour/) | IDOR, Broken Access Control, Authorisation | Completed |
+| 10 | [Let Myself In](Day-10-Let-Myself-In/) | SQL Injection, Authentication Bypass, SQL Queries | Completed |
+| 11 | [Say the Magic Words](Day-11-Say-the-Magic-Words/) | Direct Prompt Injection, AI Security | Completed |
+| 12 | [Last Cookie Standing](Day-12-Last-Cookie-Standing/) | Race Conditions, Concurrency, API Security | Completed |
 
-Tools and technologies explored during the completed challenges include:
+</details>
 
-- Kali Linux
-- Linux Terminal
-- Gobuster
-- ExifTool
-- Sherlock
-- Wireshark
-- Hydra
-- SSH
-- Python
-- Burp Suite concepts
-- CyberChef
-- Sysmon
-- Windows Event Viewer
-- Binwalk
-- Hexdump / `xxd`
-- `strings`
-- `file`
+<details>
+<summary><strong>🛡️ Days 13–19 — Blue Team, Forensics and Security Testing</strong></summary>
 
-## 📂 Repository Structure
+| Day | Room | Main Topics | Status |
+|---|---|---|---|
+| 13 | [Neighbourhood Watch](Day-13-Neighbourhood-Watch/) | SOC, SIEM, Log Analysis, Alert Triage | Completed |
+| 14 | [The Pickpocket](Day-14-The-Pickpocket/) | Info Stealer Malware, Credential Security | Completed |
+| 15 | [Who Turned Out the Lights?](Day-15-Who-Turned-Out-the-Lights/) | Wireshark, PCAP Analysis, Network Traffic | Completed |
+| 16 | [Footprints in the Snow](Day-16-Footprints-in-the-Snow/) | SSH, Brute-Force Attacks, Hydra, Log Analysis | Completed |
+| 17 | [Unwrap the Evidence](Day-17-Unwrap-the-Evidence/) | Digital Forensics, File Carving, Steganography | Completed |
+| 18 | [Homemade](Day-18-Homemade/) | Living Off the Land, LOLBins, Sysmon | Completed |
+| 19 | [Battle Plan](Day-19-Battle-Plan/) | Pentest Scope, Evidence Collection, Safe Testing | Completed |
 
-Each completed day has its own folder containing a dedicated `README.md` and relevant screenshots where available.
+</details>
 
-```text
-Advent-of-Cyber-2026-Writeups/
-│
-├── Day-04-Home-Alone/
-├── Day-05-OSINT-Nothing-Was-Stolen/
-├── Day-06-LLM-Alone/
-├── Day-07-Home-Page-Alone/
-├── Day-08-Behind-Every-Door/
-├── Day-09-Next-Door-Neighbour/
-├── Day-10-Let-Myself-In/
-├── Day-11-Say-the-Magic-Words/
-├── Day-12-Last-Cookie-Standing/
-├── Day-13-Neighbourhood-Watch/
-├── Day-14-The-Pickpocket/
-├── Day-15-Who-Turned-Out-the-Lights/
-├── Day-16-Footprints-in-the-Snow/
-├── Day-17-Unwrap-the-Evidence/
-├── Day-18-Homemade/
-├── Day-19-Battle-Plan/
-│
-└── README.md
-```
+<details>
+<summary><strong>⏳ Days 20–24 — Upcoming</strong></summary>
 
-*Note: Folder names above provide a repository structure overview. The actual folder names in GitHub may differ slightly.*
+| Day | Status |
+|---|---|
+| 20 | Upcoming |
+| 21 | Upcoming |
+| 22 | Upcoming |
+| 23 | Upcoming |
+| 24 | Upcoming |
 
-## 📌 My Documentation Approach
+</details>
 
-Each writeup focuses on:
+---
 
-- Room overview and learning objectives.
-- Concepts and techniques explored.
-- Practical steps and commands.
-- Important observations and findings.
-- Security implications and attack methodology.
-- Defensive measures and key takeaways.
-- Screenshots to support practical learning.
+## 📊 Progress Tracker
 
-**Important:** Room flags, passwords, and sensitive lab answers are intentionally excluded or redacted. These writeups focus on methodology, concepts, and learning rather than sharing direct answers.
+**Current documented progress: 19 / 24 days**
 
-## 🚀 What's Next?
+<progress value="19" max="24"></progress>
 
-The journey is still in progress!
+| Metric | Progress |
+|---|---:|
+| Total Days | 24 |
+| Documented Days | 19 |
+| Remaining Days | 5 |
+| Progress | 79.2% |
 
-I will continue documenting the remaining Advent of Cyber challenges, exploring new tools, understanding attack techniques, and strengthening my practical cybersecurity knowledge.
+---
 
-My focus is on consistent learning, hands-on practice, and building a strong foundation in application security and penetration testing.
+## 🧰 Tools & Technologies
+
+The following tools and technologies were explored during the documented rooms.
+
+| Category | Tools / Technologies |
+|---|---|
+| Operating Systems | Kali Linux, Windows, Ubuntu |
+| Linux | Bash, Linux CLI, systemctl |
+| Windows Security | Event Viewer, Windows Accounts, Sysmon |
+| Reconnaissance | Gobuster, OSINT techniques |
+| Web Security | Browser Developer Tools, HTTP, SQL |
+| Network Analysis | Wireshark, PCAP |
+| Password Security | Hydra, Password Managers, MFA |
+| Digital Forensics | ExifTool, Binwalk, Hex Editor, Strings |
+| Malware Analysis | Sysmon, PowerShell, LOLBins |
+| AI Security | LLMs, Prompt Injection, AI-assisted Analysis |
+| Scripting | Python |
+| Version Control | Git, GitHub |
+
+---
+
+## 📚 Key Learning Areas
+
+### 1. Linux and Windows Fundamentals
+- Linux command-line navigation.
+- System and service monitoring.
+- Windows user accounts and groups.
+- Windows Security Event Logs.
+- Understanding authentication events.
+
+### 2. Web Application Security
+- HTTP requests and responses.
+- DNS fundamentals.
+- Directory discovery.
+- SQL Injection.
+- Insecure Direct Object References (IDOR).
+- Authentication and authorisation.
+
+### 3. Offensive Security
+- Reconnaissance and information gathering.
+- Directory brute-forcing.
+- Password attack concepts.
+- Identifying exposed configuration files.
+- Understanding race conditions.
+- Safe and authorised security testing.
+
+### 4. Blue Team and SOC Operations
+- SOC and SIEM fundamentals.
+- Security event investigation.
+- Log analysis and alert triage.
+- Network traffic monitoring.
+- Incident escalation and documentation.
+
+### 5. Digital Forensics and Malware
+- Metadata extraction.
+- File signatures and file carving.
+- Steganography concepts.
+- Information-stealing malware.
+- Network packet investigation.
+- Living Off the Land (LOTL) techniques.
+
+### 6. AI and Emerging Security Risks
+- Large Language Models.
+- AI-assisted phishing analysis.
+- Direct prompt injection.
+- Security risks involving AI agents.
+- Backend security and concurrency issues.
+
+---
+
+## 🎯 My Learning Approach
+
+I believe practical experience matters as much as theoretical knowledge.
+
+Throughout this journey, I aim to:
+
+- Understand the reason behind each security technique.
+- Practise in authorised lab environments.
+- Document commands and investigation steps.
+- Identify both offensive techniques and defensive solutions.
+- Learn from mistakes and improve my methodology.
+- Build a public record of my cybersecurity progress.
+
+---
+
+## ⚠️ Disclaimer
+
+All content in this repository is shared for **educational and cybersecurity learning purposes only**.
+
+Practical activities are based on authorised TryHackMe lab environments. Techniques should only be used on systems for which explicit permission has been granted.
+
+Sensitive information, challenge flags, and passwords are intentionally omitted or redacted.
 
 ---
 
 ## 👩‍💻 Author
 
-**Maha Fatima**
+**Maha Fatima**  
 Junior Penetration Tester | Web App & AD Security
 
-- GitHub: [https://github.com/maha27798](https://github.com/maha27798)
-- LinkedIn: [https://www.linkedin.com/in/maha-fatima-cyberdesign/](https://www.linkedin.com/in/maha-fatima-cyberdesign/)
+- **GitHub:** [maha27798](https://github.com/maha27798)
+- **LinkedIn:** [Maha Fatima](https://www.linkedin.com/in/maha-fatima-cyberdesign/)
 
-*Learning by doing. One challenge at a time. 🔐*
+---
 
-⭐ If you find this repository helpful, feel free to explore it and follow my learning journey.
+⭐ If you find this repository useful, feel free to explore the daily walkthroughs and follow my cybersecurity learning journey.
+
+**Learning by doing. One challenge at a time. 🔐**
