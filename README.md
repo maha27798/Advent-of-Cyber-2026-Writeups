@@ -1,6 +1,5 @@
 # 🎄 Advent-of-Cyber-2026-Writeups
 
-<div align="center">
 
 <img src="cover.webp.jpg" width="100%" alt="TryHackMe Advent of Cyber 2026 - Back to Wareville">
 
