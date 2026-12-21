@@ -420,7 +420,8 @@ This room also highlighted several important defensive lessons:
 
 **Written by: Maha Fatima**
 
-Cybersecurity Enthusiast | Aspiring Application Security Analyst
+Junior Penetration Tester | Web App & AD Security
+
 
 - GitHub: https://github.com/maha27798
 - LinkedIn: https://www.linkedin.com/in/maha-fatima-cyberdesign/
