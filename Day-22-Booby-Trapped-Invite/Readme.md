@@ -12,7 +12,7 @@
 | **AttackBox / VM** | Not required |
 | **Tags** | `prompt-injection` `indirect-prompt-injection` `llm-security` `ai-agents` `aoc2026` |
 
-> **Disclaimer:** This writeup explains concepts and methodology only. The flag and sensitive location payload are intentionally redacted.
+
 
 ## 1. Overview
 
