@@ -5,7 +5,7 @@
 |---|---|
 | **Platform** | TryHackMe |
 | **Event** | Advent of Cyber 2026 — Day 20 |
-| **Room** | `<room link>` |
+| **Room** | `Casing the Joint` |
 | **Type** | Walkthrough — AttackBox + Lab Machine |
 | **Estimated Time** | 60 minutes |
 | **Date Completed** | 21 December 2026 |
