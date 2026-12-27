@@ -29,6 +29,8 @@ Topics covered include:
 - Malware analysis and digital forensics
 - Network traffic analysis
 - Penetration testing methodology
+- Linux privilege escalation
+- AWS IAM enumeration and privilege escalation
 
 **Note:** Room flags, passwords, and sensitive challenge answers are intentionally omitted or redacted. These writeups focus on concepts, methodology, and learning outcomes.
 
@@ -57,11 +59,11 @@ Topics covered include:
 | Day 17 | [Unwrap the Evidence](Day-17-Unwrap-the-Evidence/) | Digital Forensics, File Carving, Steganography | Completed |
 | Day 18 | [Homemade](Day-18-Homemade/) | Living Off the Land, LOLBins, Sysmon | Completed |
 | Day 19 | [Battle Plan](Day-19-Battle-Plan/) | Pentest Scope, Evidence Collection, Safe Testing | Completed |
-| Day 20 | Upcoming | To be documented | Pending |
-| Day 21 | Upcoming | To be documented | Pending |
-| Day 22 | Upcoming | To be documented | Pending |
-| Day 23 | Upcoming | To be documented | Pending |
-| Day 24 | Upcoming | To be documented | Pending |
+| Day 20 | [Casing the Joint](Day-20-Casing-the-Joint/) | Nmap, Banner Grabbing, UDP Scanning, Port Knocking | Completed |
+| Day 21 | [Top of the Stairs](Day-21-Top-of-the-Stairs/) | Linux Privilege Escalation, SUID, CVE-2025-32463 | Completed |
+| Day 22 | [Booby-Trapped Invite](Day-22-Booby-Trapped-Invite/) | Indirect Prompt Injection, AI Agent Security | Completed |
+| Day 23 | [IAM Home Alone](Day-23-IAM-Home-Alone/) | AWS IAM, Role Hopping, S3, Lambda, Privilege Escalation | Completed |
+| Day 24 | [Merry Christmas, Ya Filthy Animal](Day-24-Merry-Christmas-Ya-Filthy-Animal/) | Cybersecurity Knowledge Review, Interactive Challenges | Completed |
 
 ---
 
@@ -70,28 +72,32 @@ Topics covered include:
 | Metric | Count |
 |---|---:|
 | Total Advent of Cyber Days | 24 |
-| Completed & Documented | 19 |
-| Remaining | 5 |
-| Overall Progress | 79.2% |
+| Completed & Documented | 24 |
+| Remaining | 0 |
+| Overall Progress | 100% |
+
+**All 24 Advent of Cyber 2026 challenges completed! 🎄**
 
 ---
 
 ## Tools & Technologies
 
-Tools and technologies explored during the documented challenges:
+Tools and technologies explored during the challenges:
 
 | Category | Tools & Technologies |
 |---|---|
 | Operating Systems | Kali Linux, Windows, Ubuntu |
 | Linux | Bash, Linux CLI, systemctl |
 | Windows Security | Event Viewer, Windows Accounts, Sysmon |
-| Reconnaissance | Gobuster, OSINT techniques |
+| Reconnaissance | Nmap, Gobuster, OSINT techniques |
 | Web Security | Browser Developer Tools, HTTP, SQL |
-| Network Analysis | Wireshark, PCAP |
+| Network Analysis | Wireshark, PCAP, Netcat |
 | Password Security | Hydra, Password Managers, MFA |
 | Digital Forensics | ExifTool, Binwalk, Hex Editor, Strings |
 | Malware Analysis | PowerShell, Sysmon, LOLBins |
 | AI Security | LLMs, Prompt Injection, AI-assisted Analysis |
+| Cloud Security | AWS IAM, S3, Lambda, STS |
+| Privilege Escalation | SUID, Linux permissions, CVE analysis |
 | Scripting | Python |
 | Version Control | Git, GitHub |
 
@@ -100,12 +106,15 @@ Tools and technologies explored during the documented challenges:
 ## Key Learning Areas
 
 ### 1. Linux & Windows Fundamentals
+
 - Linux command-line navigation and system monitoring.
 - Windows user accounts and group permissions.
 - Windows Event Viewer and security logs.
 - Understanding authentication events.
+- Linux privilege escalation and SUID permissions.
 
 ### 2. Web Application Security
+
 - HTTP requests and responses.
 - DNS fundamentals.
 - Directory discovery and exposed configuration files.
@@ -114,7 +123,10 @@ Tools and technologies explored during the documented challenges:
 - API security and race conditions.
 
 ### 3. Offensive Security
+
 - Reconnaissance and information gathering.
+- Port scanning and service enumeration.
+- Banner grabbing and port knocking.
 - Directory brute-forcing.
 - Password attack techniques.
 - Identifying security misconfigurations.
@@ -122,6 +134,7 @@ Tools and technologies explored during the documented challenges:
 - Authorised penetration testing and scope management.
 
 ### 4. Blue Team & SOC Operations
+
 - SOC and SIEM fundamentals.
 - Security event investigation.
 - Log analysis and alert triage.
@@ -129,6 +142,7 @@ Tools and technologies explored during the documented challenges:
 - Incident escalation and documentation.
 
 ### 5. Digital Forensics & Malware Analysis
+
 - Metadata extraction.
 - File signatures and file carving.
 - Steganography concepts.
@@ -137,11 +151,20 @@ Tools and technologies explored during the documented challenges:
 - Living Off the Land (LOTL) techniques.
 
 ### 6. AI & Emerging Security Risks
+
 - Large Language Models.
 - AI-assisted phishing analysis.
-- Direct prompt injection.
+- Direct and indirect prompt injection.
 - AI agent security risks.
 - Security implications of backend concurrency.
+
+### 7. Cloud Security
+
+- AWS IAM users, policies, and trust relationships.
+- Role assumption and role hopping.
+- S3 bucket enumeration.
+- AWS Lambda permissions and invocation.
+- Cloud privilege escalation paths.
 
 ---
 
@@ -169,11 +192,14 @@ Advent-of-Cyber-2026-Writeups/
 ├── Day-17-Unwrap-the-Evidence/
 ├── Day-18-Homemade/
 ├── Day-19-Battle-Plan/
+├── Day-20-Casing-the-Joint/
+├── Day-21-Top-of-the-Stairs/
+├── Day-22-Booby-Trapped-Invite/
+├── Day-23-IAM-Home-Alone/
+├── Day-24-Merry-Christmas-Ya-Filthy-Animal/
 │
 └── README.md
 ```
-
-*Days 20–24 will be added as the challenge progresses.*
 
 ---
 
